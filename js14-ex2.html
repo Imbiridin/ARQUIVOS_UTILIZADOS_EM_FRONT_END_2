@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const TETO = 8475.55;
+        let descontoInss;
+        let perfilGerente;
+        let salario = prompt("Entre com o salário da pessoa:");
+        if (salario<=TETO) {
+            descontoInss = salario * 0.11;
+            perfilGerente = false;
+        } else {
+            descontoInss = TETO * 0.11;
+            perfilGerente = true;
+        }
+        alert(`O desconto do inss é ${descontoInss}`);
+        (perfilGerente) ? alert("Você tem perfil de gerente!") : alert("Você não tem perfil de gerente");
+    </script>
+    
+</body>
+</html>
